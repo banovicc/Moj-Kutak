@@ -1,27 +1,26 @@
 # Moj Kutak
 
-Web aplikacija za pregledavanje TV serija, izrađena u sklopu Junior Dev tečaja na Digitalnoj Dalmaciji.
+A web app for browsing TV shows, built as part of the Junior Dev course at Digitalna Dalmacija.
 
-## O projektu
+## About
 
-Moj Kutak je mali "katalog" serija. Na početnoj stranici prikazuje najpopularnije serije, a klikom na seriju otvara se stranica s detaljima: opis, glumačka postava i popis epizoda.
+Moj Kutak is a small TV show catalog. The home page displays the most popular shows, and clicking on a show opens a details page with its description, cast, and episode list.
 
-## Funkcionalnosti
+## Features
 
-- Dobrodošlica i navigacijska traka
-- Prikaz najpopularnijih serija s listanjem pomoću strelica
-- Stranica s detaljima serije (opis, glumci, epizode)
-- Odabir sezone i detalji pojedine epizode
-- Favoriti
-- Responzivan dizajn i stilovi pisani kao CSS moduli
+- Welcome screen and navigation bar
+- Popular shows carousel with arrow navigation
+- Show details page (description, cast, episodes)
+- Season selector and individual episode details
+- Favorites
+- Responsive design with styles written as CSS modules
 
-## Tehnologije
+## Tech Stack
 
-- React (komponente, CSS moduli)
-- Podaci o serijama dohvaćeni putem vanjskog API-ja
-- Deploy na Vercel
+- React (components, CSS modules)
+- Show data fetched from an external API
+- Deployed on Vercel
 
+## Development
 
-## O izradi
-
-Projekt je razvijan u svibnju 2026. Tijek rada može se pratiti u datoteci `dnevnik rada.txt`.
+The project was developed in May 2025. The progress log can be found in `dnevnik rada.txt`.
